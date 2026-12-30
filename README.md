@@ -39,4 +39,6 @@ Vaibhav KE, Shubham Thakur and Pon Rahul Murugaraj. The logs in `docs/` record w
 
 ## Licence
 
-No licence has been chosen yet. Until all three authors agree on one, please ask before reusing the code.
+[Apache License 2.0](LICENSE). Copyright 2026 Vaibhav KE, Shubham Thakur and Pon Rahul Murugaraj.
+
+The licence covers the code and notes in this repo. It does not cover the challenge data, which belongs to Amazon, or the pretrained models, which have their own licences.
