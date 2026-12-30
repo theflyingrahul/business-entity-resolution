@@ -1,0 +1,9 @@
+# extra packages for er/paper_blocking (install on top of requirements.txt)
+# CPU methods (bm25, sparkly)
+scipy>=1.11
+scikit-learn>=1.3
+# GPU methods (splade, dense, colbert); torch is expected to be installed already (use the machine's CUDA build)
+transformers>=4.40
+tokenizers>=0.19
+safetensors>=0.4
+huggingface_hub>=0.23

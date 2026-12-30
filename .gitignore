@@ -1,0 +1,40 @@
+# dataset and outputs (too big for github)
+data/*
+!data/README.md
+output/*
+!output/.gitkeep
+*.tsv
+*.zip
+*.parquet
+*.feather
+*.pkl
+*.joblib
+
+# models
+models/
+*.lgb
+*.pt
+*.bin
+*.onnx
+
+# keys
+*.pem
+
+# personal scratch stuff
+scratch/
+*.log
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/
+.idea/
